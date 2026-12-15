@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Schere, Stein, Papier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="../index.html" class="back">
+        <button>
+            <span class="button-desktop">zurück</span>
+            <span class="button-phone">zurück</span>
+        </button>
+    </a>
+    <header><h1>Schere, Stein, Papier</h1></header>
+    
+    <div class="game">
+        <h2 id="status_display_computer">Computer wartet...</h2>
+
+        <h2 id="result_computer"></h2>
+        </form>
+    </div>
+
+    <div id="result_frame" class="result">
+        <h1 id="result_display"></h1>
+    </div>
+
+    <div class="game">
+        <h2>Deine Auswahl</h2>
+        <div>
+            <button id="button_scissors" class="game_button" onclick="game(0)">Schere</button>
+            <button id="button_rock" class="game_button" onclick="game(1)">Stein</button>
+            <button id="button_paper" class="game_button" onclick="game(2)">Papier</button>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+
+</body>
+</html>
