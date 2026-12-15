@@ -34,6 +34,20 @@ button {
     width: 100px;
 }
 
+.github {
+    background: #1a1a1a;
+    color: #fff;
+    border-radius: 5px;
+    font-weight: bold;
+    padding: 10px, 10px;
+    font-size: 16px;
+    font-family: monospace;
+    cursor: pointer;
+    height: 25px;
+    width: 100px;
+}
+
+
 .unavailable {
     font-weight: normal;
     color: #757575
