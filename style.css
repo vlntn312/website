@@ -35,14 +35,12 @@ button {
 }
 
 .github {
-    background: #1a1a1a;
+    background: #242424;
     color: #fff;
     border-radius: 5px;
     font-weight: normal;
-    padding: 10px, 10px;
     font-size: 12px;
     font-family: monospace;
-    cursor: pointer;
     height: 25px;
     width: 125px;
 }
