@@ -18,8 +18,8 @@
     
     <div class="game">
         <h2 id="status_display_computer">Computer wartet...</h2>
-
-        <h2 id="result_computer"></h2>
+        
+        <h2 id="result_computer" class="computer"></h2>
         </form>
     </div>
 
@@ -36,6 +36,11 @@
         </div>
         
     </div>
+
+    <div class="restart">
+        <button id="restart_button" onclick="restart()" style="cursor: default" disabled>Neue Runde</button>
+    </div>
+    
 
     <script src="script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>

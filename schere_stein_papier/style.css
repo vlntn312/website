@@ -39,15 +39,28 @@ button {
     height: 100px;
 }
 
+.computer {
+    padding-top: 8px;
+}
+
 .game_button {
     border-radius: 0;
+    margin-top: 0px;
 }
 
 .result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 5px;
-    font-weight: bold;
+    font-weight:bolder;
+    font-size: large;
     width: 300px;
     height: 100px;
+}
+
+.restart {
+    margin-top: 20px;
 }
 
 .back button {
