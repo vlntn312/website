@@ -35,6 +35,7 @@ button {
     height: 100px;
     width: 100px;
     transition: 0.3s;
+    -webkit-tap-highlight-color: transparent;
 }
 
 button:hover:not(.unavailable):not(.github) {
