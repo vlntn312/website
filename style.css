@@ -22,9 +22,11 @@ div {
 }
 
 button {
-    background: #313131;
+    appearance: none;
+    background: #242424;
     color: #fff;
     border-radius: 10px;
+    border: 2px #333333 solid;
     font-weight: bold;
     padding: 10px, 10px;
     font-size: 16px;
@@ -32,17 +34,32 @@ button {
     cursor: pointer;
     height: 100px;
     width: 100px;
+    transition: 0.3s;
+}
+
+button:hover:not(.unavailable):not(.github) {
+    background: #202020;
+    border-color: #474747;
+    transition: 0.3s;
 }
 
 .github {
-    background: #242424;
+    background: #1b1b1b;
     color: #fff;
     border-radius: 5px;
+    border-color: #363636;
     font-weight: normal;
     font-size: 12px;
     font-family: monospace;
     height: 25px;
     width: 125px;
+    transition: 0.3s;
+}
+
+.github:hover {
+    background: #131313;
+    border-color: #535353;
+    transition: 0.3s;
 }
 
 
