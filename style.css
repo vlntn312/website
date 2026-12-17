@@ -44,6 +44,14 @@ button:hover:not(.unavailable):not(.github) {
     transition: 0.3s;
 }
 
+.game_buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 100px);
+    gap: 15px;
+    justify-content: center;
+    max-width: 560px;
+}
+
 .github {
     background: #1b1b1b;
     color: #fff;
@@ -68,4 +76,11 @@ button:hover:not(.unavailable):not(.github) {
     font-weight: normal;
     color: #757575;
     cursor: default;
+}
+
+
+@media (max-width: 768px) {
+    .game_buttons {
+        grid-template-columns: repeat(3, 100px);
+    }
 }
