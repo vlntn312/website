@@ -13,14 +13,15 @@ function restart() {
     restart_button.disabled = true;
     restart_button.style.cursor = "default";
 
-    button_scissors.style.backgroundColor = "#414141";
-    button_rock.style.backgroundColor = "#414141";
-    button_paper.style.backgroundColor = "#414141";
+    button_scissors.style.backgroundColor = "";
+    button_rock.style.backgroundColor = "";
+    button_paper.style.backgroundColor = "";
 
     result_frame.style.background = "transparent";
     result_display.innerHTML = "";
 
     result_computer.innerHTML = "";
+    status_display_computer.innerHTML = "Computer wartet..."
 }
 
 

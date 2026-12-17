@@ -16,27 +16,49 @@ body {
 }
 
 button {
+    appearance: none;
     background: #414141;
     color: #fff;
     border-radius: 10px;
+    border: 2px #333333 solid;
     font-weight: bold;
     padding: 12px;
     margin: 4px 2px;
     font-size: 16px;
     font-family: monospace;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2e2e2e;
+    border-color: #474747;
+    transition: 0.3s;
 }
 
 input {
+    appearance: none;
     background: #414141;
     color: #fff;
     border-radius: 10px;
+    border: 2px #333333 solid;
     font-weight: bold;
     padding: 12px;
     margin: 4px 2px;
     font-size: 16px;
     font-family: monospace;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+input:hover {
+    background: #2e2e2e;
+    border-color: #474747;
+    transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
 }
 
 .back button {
@@ -44,7 +66,14 @@ input {
     top: 20px;
     left: 50px;
     background: #463535;
-    border-color: #463535;
+    border-color: #352828;
+    transition: 0.3s;
+}
+
+.back button:hover {
+    background: #362929;
+    border-color: #523e3e;
+    transition: 0.3s;
 }
 
 .back .button-phone {

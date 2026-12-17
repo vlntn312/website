@@ -16,15 +16,24 @@ body {
 }
 
 button {
+    appearance: none;
     background: #414141;
     color: #fff;
     border-radius: 0px;
+    border: 2px #333333 solid;
     font-weight: bold;
     padding: 12px;
     margin: 4px 2px;
     font-size: 16px;
     font-family: monospace;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #333333;
+    border-color: #474747;
+    transition: 0.3s;
 }
 
 .game {
@@ -53,8 +62,15 @@ button {
     top: 20px;
     left: 50px;
     background: #463535;
-    border-color: #463535;
+    border-color: #352828;
     border-radius: 10px;
+    transition: 0.3s;
+}
+
+.back button:hover {
+    background: #362929;
+    border-color: #523e3e;
+    transition: 0.3s;
 }
 
 .back .button-phone {
